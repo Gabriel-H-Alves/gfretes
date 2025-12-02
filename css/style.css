@@ -1,0 +1,332 @@
+/* --- G.Fretes - Style CSS (Dark Theme Final) --- */
+
+/* Paleta de Cores e Fontes */
+:root {
+    --color-bg-dark: #1a1a1a;        /* Fundo principal escuro */
+    --color-card-dark: #2c2c2c;      /* Fundo dos cards (Elemento) */
+    --color-accent: #ff5722;         /* Laranja/Vermelho (Ação e Destaque) */
+    --color-text-light: #f0f0f0;     /* Texto Principal (Branco Suave) */
+    --color-text-secondary: #b0b0b0; /* Texto Secundário */
+    --color-border: #444444;         /* Linhas de separação */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text-light);
+    background-color: var(--color-bg-dark);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Componentes Comuns (Cards e Botões) --- */
+.card {
+    background-color: var(--color-card-dark);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.main-content {
+    padding-top: 30px;
+}
+
+.btn-base {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-text-light);
+}
+
+.btn-primary:hover {
+    background-color: #e64a19;
+}
+
+/* --- Header --- */
+.header {
+    background-color: var(--color-bg-dark);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+.header a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+/* --- Hero Section (Banner) --- */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    min-height: 350px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.hero-text {
+    flex: 2;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    color: var(--color-text-light);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1em;
+    color: var(--color-text-secondary);
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero .btn-primary {
+    font-size: 1.1em;
+    padding: 15px 30px;
+}
+
+/* --- Calculator Section --- */
+.calculator-section {
+    margin-bottom: 60px;
+}
+
+.calculator-section h3 {
+    text-align: center;
+    color: var(--color-accent);
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--color-text-secondary);
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1 1 48%;
+    min-width: 280px;
+}
+
+.form-group.full-width {
+    flex: 1 1 100%;
+}
+
+.form-group h4 {
+    color: var(--color-accent);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--color-text-light);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    font-size: 1em;
+}
+
+.checkbox-group label {
+    color: var(--color-text-secondary);
+    margin-top: 10px;
+}
+
+.result-box {
+    background-color: var(--color-bg-dark);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid var(--color-accent);
+    text-align: center;
+}
+
+.total-display .value {
+    font-size: 3.5em;
+    font-weight: 700;
+    color: var(--color-accent);
+    display: block;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.btn-submit {
+    padding: 15px 30px;
+    font-size: 1em;
+}
+
+.btn-secondary {
+    background-color: #25D366; 
+    color: var(--color-text-light);
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* --- Features and Capacity Section (Grid) --- */
+.features, .testimonials {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.features h3, .testimonials h3 {
+    color: var(--color-accent);
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.features-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    flex: 1 1 30%;
+    padding: 30px;
+    transition: transform 0.3s;
+    border-top: 4px solid var(--color-accent);
+    margin-bottom: 30px;
+}
+
+.feature-item h4 {
+    color: var(--color-accent);
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+/* --- Testimonials Section Styling --- */
+.testimonial-item {
+    flex: 1 1 30%;
+    padding: 25px;
+    text-align: left;
+    border-top: 4px solid var(--color-accent);
+}
+
+.testimonial-item .quote {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: var(--color-text-light);
+}
+
+.testimonial-item .author {
+    font-weight: 600;
+    color: var(--color-accent);
+}
+
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-secondary);
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid var(--color-border);
+    margin-top: 40px;
+}
+
+.footer-links a {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+
+/* --- Responsividade --- */
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    .hero-image {
+        margin-top: 20px;
+        order: -1;
+    }
+    .form-grid {
+        flex-direction: column;
+    }
+    .form-group {
+        flex: 1 1 100%;
+        min-width: unset;
+    }
+    .form-actions {
+        flex-direction: column;
+    }
+    .btn-submit, .btn-secondary {
+        width: 100%;
+    }
+    .features-grid {
+        flex-direction: column;
+    }
+    .feature-item, .testimonial-item {
+        flex: 1 1 100%;
+        margin: 10px 0;
+    }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.Fretes - Seu Frete Rápido em SP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">G.Fretes</h1>
+            <nav>
+                <a href="#orcamento">Calcule seu Frete</a>
+                <a href="https://wa.me/5511995881856" target="_blank" class="btn-whatsapp">📞 (11) 99588-1856</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+
+        <section class="hero card">
+            <div class="hero-text">
+                <h2>Seu Frete Rápido e Seguro em São Paulo Capital.</h2>
+                <p>Especialistas em pequenas mudanças e entregas urgentes na *Zona Sul e Oeste* com agilidade e segurança, utilizando nossa Pickup Montana.</p>
+                <a href="#orcamento" class="btn-primary btn-base">Solicitar Orçamento Rápido</a>
+            </div>
+            <div class="hero-image">
+                
+            </div>
+        </section>
+        
+        <section class="capacity-section features-grid container">
+            <div class="feature-item card">
+                <h4><span class="icon">🚛</span> O Veículo Certo</h4>
+                <p>A Montana é ideal para acesso rápido em vias congestionadas de SP e garante a segurança de itens pequenos e médios.</p>
+            </div>
+            <div class="feature-item card">
+                <h4><span class="icon">📐</span> Capacidade Máxima</h4>
+                <p>Volume útil de até **1.100 litros** e peso máximo de **600 kg** (aproximadamente 1 geladeira, 1 sofá de 2 lugares e caixas).</p>
+            </div>
+            <div class="feature-item card">
+                <h4><span class="icon">🛡️</span> Materiais de Proteção</h4>
+                <p>Equipado com cordas, lonas e cobertores para garantir que seus itens cheguem intactos e sem riscos.</p>
+            </div>
+        </section>
+
+        <section id="orcamento" class="calculator-section card">
+            <h3>Calculadora G.Fretes: Orçamento Instantâneo</h3>
+            <p class="subtitle">Insira as informações para uma estimativa. Confirmação final via WhatsApp.</p>
+
+            <form id="freteForm" class="form-grid">
+
+                <div class="form-group full-width">
+                    <h4>Passo 1: Destinos (Distância Estimada)</h4>
+                    <label for="distancia">Distância (Apenas para Simulação)</label>
+                    <input type="number" id="distancia" placeholder="Ex: 15 km" min="1" required>
+                    <small>Na versão final, a distância seria calculada automaticamente pelo CEP.</small>
+                </div>
+
+                <div class="form-group">
+                    <h4>Passo 2: Tipo de Frete e Espera</h4>
+                    <label for="tipoServico">Tipo de Frete</label>
+                    <select id="tipoServico">
+                        <option value="mudanca">Mudança Pequena</option>
+                        <option value="eletro">Transporte de Móvel/Eletro</option>
+                        <option value="retirada">Retirada de Loja/Mercado</option>
+                        <option value="express">Outros / Frete Expresso</option>
+                    </select>
+
+                    <label for="tempoEspera" style="margin-top: 20px;">Tempo de Espera Extra (após tolerância)</label>
+                    <select id="tempoEspera">
+                        <option value="0">0 minutos (incluso na taxa)</option>
+                        <option value="1">15 minutos (+ R$ 25,00)</option>
+                        <option value="2">30 minutos (+ R$ 50,00)</option>
+                        <option value="3">45 minutos (+ R$ 75,00)</option>
+                        <option value="4">60 minutos (+ R$ 100,00)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <h4>Serviços Adicionais</h4>
+                    <label><input type="checkbox" id="checkEscada" value="40"> Escada / Andares (+ R$ 40,00)</label>
+                    <small style="display: block; color: var(--color-text-secondary); margin-top: 10px;">*Não realizamos serviços de montagem/desmontagem de móveis.</small>
+                </div>
+
+                <div class="form-group full-width result-box">
+                    <h4>Passo 3: Orçamento Estimado</h4>
+                    <div class="total-display">
+                        <span class="label">VALOR ESTIMADO:</span>
+                        <span id="valorEstimado" class="value">R$ 0,00</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h4>Passo 4: Contato</h4>
+                    <label for="nome">Seu Nome</label>
+                    <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="whatsapp">Seu WhatsApp</label>
+                    <input type="tel" id="whatsapp" placeholder="(11) 9XXXX-XXXX" required>
+                </div>
+
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn-submit btn-base">CALCULAR E ENVIAR ORÇAMENTO</button>
+                    <a id="whatsappLink" href="https://wa.me/5511995881856" target="_blank" class="btn-secondary btn-base">FALAR AGORA NO WHATSAPP (Direto)</a>
+                </div>
+            </form>
+        </section>
+
+        <section class="testimonials">
+            <h3>O que dizem nossos clientes em SP</h3>
+            <div class="features-grid">
+                <div class="testimonial-item card">
+                    <p class="quote">"O frete foi muito rápido! Ele transportou meu fogão do Tatuapé para a Mooca em menos de 1 hora. Preço justo e ótimo atendimento!"</p>
+                    <p class="author">- Ana P., Tatuapé</p>
+                </div>
+                <div class="testimonial-item card">
+                    <p class="quote">"Excelente serviço. Ajudou na amarração dos móveis e foi super cuidadoso. Recomendo o G.Fretes a todos."</p>
+                    <p class="author">- Carlos M., Pinheiros</p>
+                </div>
+                <div class="testimonial-item card">
+                    <p class="quote">"Precisava de uma retirada urgente na Leroy Merlin, e ele atendeu prontamente. Muita agilidade e profissionalismo."</p>
+                    <p class="author">- Rafaela L., Morumbi</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="features">
+            <h3>Nossos Diferenciais</h3>
+            <div class="features-grid">
+                <div class="feature-item card">
+                    <h4><span class="icon">⏱️</span> Agilidade e Foco</h4>
+                    <p>Atendimento prioritário nas regiões de maior movimento de São Paulo.</p>
+                </div>
+                <div class="feature-item card">
+                    <h4><span class="icon">💰</span> Transparência Total</h4>
+                    <p>O preço é sempre combinado e confirmado antes do serviço, sem surpresas.</p>
+                </div>
+                <div class="feature-item card">
+                    <h4><span class="icon">🔒</span> Segurança e Cuidado</h4>
+                    <p>Sua carga é tratada com máximo cuidado e sempre acondicionada corretamente.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 G.Fretes - Fretes & Carretos. SP Capital.</p>
+            <div class="footer-links">
+                <a href="#politica-frete">Política de Frete e Valores</a> | 
+                <a href="https://wa.me/5511995881856" target="_blank">Contato WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
